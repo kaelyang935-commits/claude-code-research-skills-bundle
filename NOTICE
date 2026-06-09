@@ -1,0 +1,48 @@
+claude-code-research-skills-bundle
+==================================
+
+本產品打包(vendor)了多個社群開發的 Claude Code 科研 skill。各 skill 保留其
+上游原始授權與署名；完整清單見 CREDITS.md。本 NOTICE 為摘要。
+
+本 repo 原創部分（README、scripts、docs 等）：MIT License，(c) 2026 <USER>。
+
+------------------------------------------------------------------------------
+打包之第三方 skill（MIT）
+------------------------------------------------------------------------------
+* nature-skills — (c) 2026 Yuan Yizhe
+  https://github.com/Yuan1z0825/nature-skills @ 832b70c
+  → nature-reader, nature-figure, nature-paper2ppt, nature-citation,
+    nature-data, nature-polishing, nature-writing, nature-academic-search,
+    nature-reviewer
+
+* claude-scholar — (c) 2026 Gaorui Zhang
+  https://github.com/Galaxy-Dawn/claude-scholar @ 34d0cdb
+  → nature-response, ml-paper-writing, review-response, writing-anti-ai
+
+* Deep-Research-skills — (c) 2026 Lan Zheng
+  https://github.com/Weizhena/Deep-Research-skills @ e5479f8
+  → research-zh (research, research-deep, research-add-fields,
+    research-report, research-add-items)
+
+* aigc-down-skill — (c) 2026 cangtianhuang
+  https://github.com/Yezery/aigc-down-skill @ dc47917
+
+* Humanizer-zh — (c) 2026 歸藏 (op7418)，譯自 blader/humanizer
+  https://github.com/op7418/Humanizer-zh @ 91f3d39
+
+* AIGC-Detector-Pro — (c) 2026 free-revalution
+  https://github.com/free-revalution/AIGC-Detector-Pro @ ccae71e
+  → aigc-detector
+
+------------------------------------------------------------------------------
+打包之第三方 skill（CC-BY-NC 4.0 — 非商業、不可重新授權）
+位於 skills/_noncommercial/
+------------------------------------------------------------------------------
+* academic-research-skills — (c) 2026 吳政宜 / Cheng-I Wu
+  https://github.com/Imbad0202/academic-research-skills @ b5a3370
+  → deep-research, academic-paper, academic-paper-reviewer, academic-pipeline
+
+  Based on Academic Research Skills by Cheng-I Wu
+  https://github.com/Imbad0202/academic-research-skills
+
+  ⚠ 禁止商業使用。此部分不適用本 repo 的 MIT 授權。
